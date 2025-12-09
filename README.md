@@ -70,3 +70,72 @@ Once published:
 ```bash
 git clone https://github.com/abhizeet17/api-sentinel-pro.git
 cd api-sentinel-pro
+
+Then:
+
+Open chrome://extensions in Chrome.
+
+Enable Developer mode (top-right).
+
+Click Load unpacked.
+
+Select the api-sentinel-pro folder.
+
+The extension should now appear in your toolbar.
+
+🧾 Permissions
+
+API Sentinel Pro uses the following Chrome permissions:
+
+webRequest / webRequestBlocking
+To observe network/API calls in real time.
+
+tabs / activeTab
+To identify the currently active tab and associate API calls correctly.
+
+storage
+To store user preferences (theme, thresholds, etc.) locally.
+
+downloads
+To export logs as HAR / CSV to your local machine.
+
+clipboardWrite
+To copy AI prompts, curl commands, or snippets when you click “Copy” or “Ask AI”.
+
+The extension does not send your data to any external server controlled by the developer.
+All processing happens locally in your browser.
+For details, see the Privacy Policy
+.
+
+🔐 Privacy
+
+API Sentinel Pro:
+
+Does not collect or sell personal data
+
+Does not send logs or API payloads to any backend server
+
+Stores only local preferences in chrome.storage.local
+
+For full details, see the Privacy Policy:
+https://abhizeet17.github.io/api-sentinel-pro/privacy-policy.html
+
+📜 Terms of Use
+
+By using this extension, you agree to the Terms of Use:
+https://abhizeet17.github.io/api-sentinel-pro/terms.html
+
+🧱 Roadmap (Ideas)
+
+More visual analytics (heatmaps, per-endpoint graphs)
+
+Custom alert rules for specific APIs
+
+Export to external tools (Sentry, Datadog, etc.)
+
+More AI providers and custom prompt templates
+
+👤 Author
+
+Anantha Abhijeet
+© 2025 – All rights reserved.
