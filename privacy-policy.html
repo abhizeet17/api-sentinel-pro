@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Privacy Policy – API Sentinel Pro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 16px 40px;
+      line-height: 1.6;
+      color: #0f172a;
+    }
+    h1, h2 {
+      color: #0b1120;
+    }
+    h1 {
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+    h2 {
+      margin-top: 24px;
+      font-size: 20px;
+    }
+    small {
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy – API Sentinel Pro</h1>
+  <small>© 2025 Anantha Abhijeet</small>
+
+  <h2>1. Introduction</h2>
+  <p>API Sentinel Pro (“the Extension”) is a browser-based developer tool designed to monitor and analyze API/network activity directly within the user’s browser. This Privacy Policy describes how the Extension handles, stores, and processes data. By installing or using the Extension, you agree to this Privacy Policy.</p>
+
+  <h2>2. Data Collection</h2>
+  <p>The Extension does <strong>not</strong> collect, store, transmit, or sell any personal data. All API activity, logs, errors, and network information remain entirely on your device and are never sent to any external server controlled by the developer. The Extension operates locally within the browser.</p>
+
+  <h2>3. What Data Is Handled Locally</h2>
+  <h3>3.1 Network Request Metadata</h3>
+  <p>To display API behavior, the Extension reads request URL, method, status code, timing information, and error type (network, CORS, timeout, etc.). This information is processed in-memory and is never transmitted externally.</p>
+
+  <h3>3.2 Stored Preferences</h3>
+  <p>User settings such as log retention, slow-call thresholds, theme preference, and timestamp format are stored via <code>chrome.storage.local</code>. These values never leave your browser.</p>
+
+  <h2>4. AI Integration (Ask AI Feature)</h2>
+  <p>API Sentinel Pro allows users to send specific API error details manually to third-party Large Language Models (LLMs) such as OpenAI ChatGPT, Google Gemini, Anthropic Claude, Mistral, or Grok.</p>
+  <ul>
+    <li>The Extension does not automatically send any data to these systems.</li>
+    <li>Data is sent only when the user explicitly chooses to use the Ask AI feature.</li>
+    <li>Data is sent client-to-client (from your browser to the selected AI provider’s site), not through any server owned by the developer.</li>
+    <li>The Extension does not intercept or store conversation content.</li>
+  </ul>
+  <p>Users are subject to the privacy policies of the selected AI provider.</p>
+
+  <h2>5. Permissions Explanation</h2>
+  <h3>5.1 <code>webRequest</code> / <code>webRequestBlocking</code></h3>
+  <p>Used to observe network events in real time so that API calls and failures can be displayed. No data is uploaded or stored externally.</p>
+
+  <h3>5.2 <code>tabs</code> / <code>activeTab</code></h3>
+  <p>Used only to identify the currently active page for correct filtering. Browsing history is not collected.</p>
+
+  <h3>5.3 <code>downloads</code></h3>
+  <p>Used only when the user exports logs (HAR/CSV). Files are saved locally on your device.</p>
+
+  <h3>5.4 <code>clipboardWrite</code></h3>
+  <p>Used only when the user explicitly copies content (e.g., AI prompts or cURL snippets) to the clipboard.</p>
+
+  <h3>5.5 <code>storage</code></h3>
+  <p>Used to store user preferences locally in the browser.</p>
+
+  <h2>6. Third-Party Services</h2>
+  <p>The Extension does not use analytics, telemetry, tracking pixels, or any third-party logging services.</p>
+
+  <h2>7. Data Sharing</h2>
+  <p>We do not sell, share, or transfer user data to any third party. All data remains within your browser unless you manually export it.</p>
+
+  <h2>8. Data Retention</h2>
+  <p>All logs are temporary and kept only in memory unless the user exports them. Clearing logs or closing the browser session removes them.</p>
+
+  <h2>9. Children’s Privacy</h2>
+  <p>API Sentinel Pro is intended for developers and is not designed for children under 13.</p>
+
+  <h2>10. Updates to This Policy</h2>
+  <p>This Privacy Policy may be updated from time to time. Changes will be posted on this page with an updated effective date.</p>
+
+  <h2>11. Contact</h2>
+  <p>For privacy-related questions, you may contact the developer:<br/>
+    <strong>Anantha Abhijeet</strong><br/>
+    © 2025
+  </p>
+</body>
+</html>
